@@ -8,7 +8,7 @@ I believe the future of FinTech lies in zero-trust architecture and ethical inno
 
 * 🛡️ **Specialties:** Digital Transformation, Corporate Fraud Prevention, IT Compliance
 * 🏢 **Company:** Founder at Itzkovich Tech Advisory
-* 📫 **How to reach me:** contact@avi-itzkovich.com
+* 📫 **How to reach me:** aviitzkovich@gmail.com
 
 ---
 
